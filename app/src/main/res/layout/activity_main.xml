@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+
+            </ImageView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="6dp"
+                android:text="College Admission Form"
+                android:textAlignment="center"
+                android:textSize="34sp"
+                android:textStyle="bold"></TextView>
+
+        </RelativeLayout>
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp">
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            tools:ignore="ExtraText">
+
+            <TextView
+                android:id="@+id/Name"
+                android:layout_width="71dp"
+                android:layout_height="19dp"
+                android:text="Name :" />
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="299dp"
+                android:layout_height="48dp"
+                android:ellipsize="none"
+                android:ems="10"
+                android:inputType="text"
+                android:hint="Enter Yout Name"
+                tools:ignore="Autofill" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="331dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/Enumber"
+                android:layout_width="69dp"
+                android:layout_height="31dp"
+                android:text="Number :" />
+
+            <EditText
+                android:id="@+id/wtEnumber"
+                android:layout_width="257dp"
+                android:layout_height="48dp"
+                android:ellipsize="none"
+                android:ems="10"
+                android:hint="Enter Your Enrollment"
+                android:inputType="number"
+                tools:ignore="Autofill" />
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="331dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/Monumber"
+                android:layout_width="69dp"
+                android:layout_height="31dp"
+                android:text="Mobile :" />
+
+            <EditText
+                android:id="@+id/wtMonumber"
+                android:layout_width="257dp"
+                android:layout_height="48dp"
+                android:ellipsize="none"
+                android:ems="10"
+                android:hint="Enter Your Mo.Number"
+                android:inputType="number"
+                tools:ignore="Autofill" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="331dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/Mail"
+                android:layout_width="69dp"
+                android:layout_height="31dp"
+                android:text="Email :" />
+
+            <EditText
+                android:id="@+id/wtMail"
+                android:layout_width="268dp"
+                android:layout_height="48dp"
+                android:ellipsize="none"
+                android:ems="10"
+                android:hint="Enter Your Email Address"
+                android:inputType="textEmailAddress"
+                tools:ignore="Autofill" />
+        </LinearLayout>
+
+        <RadioGroup
+            android:layout_width="320dp"
+            android:layout_height="330dp"
+            android:id="@+id/radioGender">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:text="Gender"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/rdMale"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Male" />
+
+            <RadioButton
+                android:id="@+id/rdFemale"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Female" />
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:text="Interested Course"
+                android:textSize="16sp" />
+
+            <CheckBox
+                android:id="@+id/checkBox7"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Diploma" />
+
+            <CheckBox
+                android:id="@+id/checkBox5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="D2D" />
+
+            <CheckBox
+                android:id="@+id/checkBox6"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="BCA" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnSubmit"
+                    android:layout_width="120dp"
+                    android:layout_height="50dp"
+                    android:text="Submit" />
+
+                <Button
+                    android:id="@+id/btnClear"
+                    android:layout_width="120dp"
+                    android:layout_height="48dp"
+                    android:text="Clear" />
+            </LinearLayout>
+
+        </RadioGroup>
+
+    </LinearLayout>
+
+</ScrollView>
